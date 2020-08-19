@@ -4,7 +4,7 @@
 
 ## Windows
 
-- winget by Microsoft
+- [winget](https://github.com/microsoft/winget-cli) by Microsoft
 - Chocolatey
 - AppGet
 - NuGet (.NET only)
