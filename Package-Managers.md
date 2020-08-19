@@ -9,5 +9,10 @@
 - AppGet
 - NuGet (.NET only)
 
+## macOS
+
+- [Homebrew](https://brew.sh/)
+
 ## Android
+
 
