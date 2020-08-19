@@ -1,7 +1,3 @@
-# Package Managers by OS
-
-## Linux
-
 ## Windows
 
 - [winget](https://github.com/microsoft/winget-cli) by Microsoft
@@ -13,6 +9,7 @@
 
 - [Homebrew](https://brew.sh/)
 
-## Android
+## Linux
 
+## Android
 
