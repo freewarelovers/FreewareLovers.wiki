@@ -5,6 +5,9 @@
 ## Windows
 
 - winget by Microsoft
+- Chocolatey
+- AppGet
+- NuGet (.NET only)
 
 ## Android
 
