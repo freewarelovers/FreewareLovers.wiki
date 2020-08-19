@@ -15,3 +15,7 @@ This is a list of software package management systems, categorized by operating 
 
 ## Android
 
+
+***
+[List of software package management systems](https://en.wikipedia.org/wiki/List_of_software_package_management_systems) at Wikipedia.
+
