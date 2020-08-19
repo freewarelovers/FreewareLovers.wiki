@@ -6,7 +6,7 @@
 
 - [winget](https://github.com/microsoft/winget-cli) by Microsoft
 - Chocolatey
-- AppGet
+- [AppGet](https://appget.net/)
 - NuGet (.NET only)
 
 ## macOS
