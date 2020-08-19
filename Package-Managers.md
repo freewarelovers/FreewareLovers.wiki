@@ -6,6 +6,7 @@ This is a list of software package management systems, categorized by operating 
 - [Chocolatey](https://chocolatey.org/)
 - [AppGet](https://appget.net/)
 - [NuGet](https://www.nuget.org/) (.NET only)
+- [Scoop](https://scoop.sh/)
 
 ## macOS
 
